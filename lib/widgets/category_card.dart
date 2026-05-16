@@ -8,11 +8,13 @@ class CategoryCard extends StatelessWidget {
     required this.description,
     required this.price,
     required this.onPressed,
+    this.containerColor,
   });
 
   final String name;
   final ImageProvider picture;
   final String description;
+  final Color? containerColor;
   final String price;
   final VoidCallback onPressed;
 
@@ -21,7 +23,11 @@ class CategoryCard extends StatelessWidget {
     return GestureDetector(
       onTap: onPressed,
       child: Container(
-        decoration: BoxDecoration(color: Colors.white),
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(8),
+        ),
+        // margin: EdgeInsets.symmetric(horizontal: 8, vertical: 8),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
