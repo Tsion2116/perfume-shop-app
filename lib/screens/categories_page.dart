@@ -13,7 +13,7 @@ class _CategoriesPageState extends State<CategoriesPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(),
+      appBar: AppBar(backgroundColor: Colors.white),
       drawer: Drawer(child: Text('drawer')),
       body: Container(
         width: double.infinity,
@@ -74,58 +74,56 @@ class _CategoriesPageState extends State<CategoriesPage> {
                 ),
               ),
               Expanded(
-                child: Padding(
-                  padding: EdgeInsets.only(right: 16),
-                  child: GridView.count(
-                    crossAxisCount: 2,
-                    childAspectRatio: 0.65,
-                    mainAxisSpacing: 8,
-                    crossAxisSpacing: 8,
-                    children: [
-                      CategoryCard(
-                        name: 'Dior',
-                        picture: AssetImage('assets/images/perfume_1.jpg'),
-                        description: 'Amazing Smell',
-                        price: 'dollar 45',
-                        onPressed: () {},
-                      ),
-                      CategoryCard(
-                        name: 'Dior',
-                        picture: AssetImage('assets/images/perfume_1.jpg'),
-                        description: 'Amazing Smell',
-                        price: 'dollar 45',
-                        onPressed: () {},
-                      ),
-                      CategoryCard(
-                        name: 'Dior',
-                        picture: AssetImage('assets/images/perfume_1.jpg'),
-                        description: 'Amazing Smell',
-                        price: 'dollar 45',
-                        onPressed: () {},
-                      ),
-                      CategoryCard(
-                        name: 'Dior',
-                        picture: AssetImage('assets/images/perfume_1.jpg'),
-                        description: 'Amazing Smell',
-                        price: 'dollar 45',
-                        onPressed: () {},
-                      ),
-                      CategoryCard(
-                        name: 'Dior',
-                        picture: AssetImage('assets/images/perfume_1.jpg'),
-                        description: 'Amazing Smell',
-                        price: 'dollar 45',
-                        onPressed: () {},
-                      ),
-                      CategoryCard(
-                        name: 'Dior',
-                        picture: AssetImage('assets/images/perfume_1.jpg'),
-                        description: 'Amazing Smell',
-                        price: 'dollar 45',
-                        onPressed: () {},
-                      ),
-                    ],
-                  ),
+                child: GridView.count(
+                  crossAxisCount: 2,
+                  childAspectRatio: 0.65,
+                  mainAxisSpacing: 8,
+                  crossAxisSpacing: 8,
+                  padding: EdgeInsets.only(top: 16, left: 8),
+                  children: [
+                    CategoryCard(
+                      name: 'Dior',
+                      picture: AssetImage('assets/images/perfume_1.jpg'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'Dior',
+                      picture: AssetImage('assets/images/perfume_1.jpg'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'Dior',
+                      picture: AssetImage('assets/images/perfume_1.jpg'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'Dior',
+                      picture: AssetImage('assets/images/perfume_1.jpg'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'Dior',
+                      picture: AssetImage('assets/images/perfume_1.jpg'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'Dior',
+                      picture: AssetImage('assets/images/perfume_1.jpg'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                  ],
                 ),
               ),
             ],
