@@ -88,6 +88,20 @@ class _CategoriesPageState extends State<CategoriesPage> {
                   padding: EdgeInsets.only(top: 16, left: 8),
                   children: [
                     CategoryCard(
+                      name: 'gucci',
+                      picture: AssetImage('assets/images/gucci/gucci_1.png'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'Dior',
+                      picture: AssetImage('assets/images/dior/dior_6.webp'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
                       name: 'chanel',
                       picture: AssetImage('assets/images/chanel/chanel_4.png'),
                       description: 'Amazing Smell',
@@ -101,13 +115,15 @@ class _CategoriesPageState extends State<CategoriesPage> {
                       price: 'dollar 45',
                       onPressed: () {},
                     ),
+
                     CategoryCard(
-                      name: 'gucci',
-                      picture: AssetImage('assets/images/gucci/gucci_1.png'),
+                      name: 'Dior',
+                      picture: AssetImage('assets/images/dior/dior_3.webp'),
                       description: 'Amazing Smell',
                       price: 'dollar 45',
                       onPressed: () {},
                     ),
+
                     CategoryCard(
                       name: 'gucci',
                       picture: AssetImage('assets/images/gucci/gucci_2.webp'),
@@ -132,13 +148,6 @@ class _CategoriesPageState extends State<CategoriesPage> {
                     CategoryCard(
                       name: 'Dior',
                       picture: AssetImage('assets/images/dior/dior_8.png'),
-                      description: 'Amazing Smell',
-                      price: 'dollar 45',
-                      onPressed: () {},
-                    ),
-                    CategoryCard(
-                      name: 'Dior',
-                      picture: AssetImage('assets/images/dior/dior_4.webp'),
                       description: 'Amazing Smell',
                       price: 'dollar 45',
                       onPressed: () {},
