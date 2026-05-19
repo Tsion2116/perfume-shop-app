@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../l10n/app_localizations.dart';
 import '../widgets/category_card.dart';
 import '../widgets/category_chip.dart';
+import '../styles/constants.dart';
 
 class CategoriesPage extends StatefulWidget {
   const CategoriesPage({
@@ -19,10 +20,18 @@ class CategoriesPage extends StatefulWidget {
 }
 
 class _CategoriesPageState extends State<CategoriesPage> {
+  String selectedCategory = 'All';
+
   void _changeLanguage(Locale locale) {
     if (widget.onLanguageChange != null) {
       widget.onLanguageChange!(locale);
     }
+  }
+
+  void selectChip(String category) {
+    setState(() {
+      selectedCategory = category;
+    });
   }
 
   @override
@@ -79,8 +88,14 @@ class _CategoriesPageState extends State<CategoriesPage> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(AppLocalizations.of(context)!.featured),
-                    Text(AppLocalizations.of(context)!.categories),
+                    Text(
+                      AppLocalizations.of(context)!.featured,
+                      style: mediumTextStyle,
+                    ),
+                    Text(
+                      AppLocalizations.of(context)!.categories,
+                      style: largeTextStyle,
+                    ),
                     SizedBox(height: 16),
                     SingleChildScrollView(
                       scrollDirection: Axis.horizontal,
@@ -91,32 +106,32 @@ class _CategoriesPageState extends State<CategoriesPage> {
                         children: [
                           CategoryChip(
                             text: AppLocalizations.of(context)!.all,
-                            isSelected: false,
-                            onSelected: selectChip,
+                            isSelected: selectedCategory == 'All',
+                            onSelected: () => selectChip('All'),
                           ),
 
                           CategoryChip(
                             text: AppLocalizations.of(context)!.missDior,
-                            isSelected: false,
-                            onSelected: selectChip,
+                            isSelected: selectedCategory == 'dior',
+                            onSelected: () => selectChip('dior'),
                           ),
 
                           CategoryChip(
                             text: AppLocalizations.of(context)!.chanel,
-                            isSelected: false,
-                            onSelected: selectChip,
+                            isSelected: selectedCategory == 'chanel',
+                            onSelected: () => selectChip('chanel'),
                           ),
 
                           CategoryChip(
                             text: AppLocalizations.of(context)!.gucci,
-                            isSelected: false,
-                            onSelected: selectChip,
+                            isSelected: selectedCategory == 'gucci',
+                            onSelected: () => selectChip('gucci'),
                           ),
 
                           CategoryChip(
                             text: AppLocalizations.of(context)!.hermes,
-                            isSelected: false,
-                            onSelected: selectChip,
+                            isSelected: selectedCategory == 'hermes',
+                            onSelected: () => selectChip('hermes'),
                           ),
                         ],
                       ),
@@ -207,5 +222,3 @@ class _CategoriesPageState extends State<CategoriesPage> {
     );
   }
 }
-
-void selectChip(bool isSelected) {}

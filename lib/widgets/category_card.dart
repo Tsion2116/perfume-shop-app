@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:perfume_shop/styles/constants.dart';
 
 class CategoryCard extends StatelessWidget {
   const CategoryCard({
@@ -32,9 +33,9 @@ class CategoryCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.center,
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
           children: [
-            Text(name),
+            Text(name, style: smallBoldTextStyle),
             SizedBox(width: 200, height: 200, child: Image(image: picture)),
-            Text(description),
+            Text(description, style: smallTextStyle),
             Text(price),
           ],
         ),
