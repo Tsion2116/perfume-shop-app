@@ -1,0 +1,45 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Mon Application",
+  
+  "featured": "À la une",
+  "categories": "Catégories",
+  
+  "all": "Tous",
+  "missDior": "Miss Dior",
+  "chanel": "Chanel",
+  "gucci": "Gucci",
+  "hermes": "Hermès",
+  
+  "gucciOne": "FLORA GARDENIA",
+  "gucciOneDesc": "Un parfum floral lumineux aux notes de gardénia, jasmin et fleur de poirier.",
+  "gucciOneInfo": "GUCCI FLORA 100ml",
+  
+  "gucciTwo": "FLORA GORGEOUS",
+  "gucciTwoDesc": "Un parfum vibrant et captivant au gardénia, jasmin et vanille.",
+  "gucciTwoInfo": "GUCCI FLORA 100ml",
+  
+  "diorOne": "BLOOMING BOUQUET",
+  "diorOneDesc": "Un bouquet frais et romantique de pivoine, rose et musc blanc.",
+  "diorOneInfo": "DIOR BLOOMING 100ml",
+  
+  "diorTwo": "J'ADORE",
+  "diorTwoDesc": "Une composition florale iconique d'ylang-ylang, rose et jasmin.",
+  "diorTwoInfo": "DIOR J'ADORE 100ml",
+  
+  "chanelOne": "CHANEL N°5",
+  "chanelOneDesc": "Un classique intemporel aux aldéhydes, jasmin, rose et bois de santal.",
+  "chanelOneInfo": "CHANEL N°5 100ml",
+  
+  "chanelTwo": "COCO MADEMOISELLE",
+  "chanelTwoDesc": "Un parfum oriental moderne à l'orange, jasmin et patchouli.",
+  "chanelTwoInfo": "CHANEL COCO 100ml",
+  
+  "hermesOne": "TERRE D'HERMÈS",
+  "hermesOneDesc": "Un parfum terreux et boisé à l'orange, pamplemousse et cèdre.",
+  "hermesTwoInfo": "HERMÈS TWILLY 100ml",
+  
+  "hermesTwo": "TWILLY D'HERMÈS",
+  "hermesTwoDesc": "Un parfum floral épicé au gingembre, tubéreuse et bois de santal.",
+  "hermesTwoInfo": "HERMÈS TWILLY 100ml"
+}

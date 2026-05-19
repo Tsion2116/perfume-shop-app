@@ -1,0 +1,48 @@
+{
+  "@@locale": "en",
+  "appTitle": "My App",
+  
+  "featured": "Featured",
+
+  "categories": "Categories",
+  
+  "all": "All",
+  "missDior": "Miss Dior",
+  "chanel": "Chanel",
+  "gucci": "Gucci",
+  "hermes": "Hermes",
+
+  
+  "gucciOne": "FLORA GARDENIA",
+  "gucciOneDesc": "A luminous floral fragrance with gardenia, jasmine, and pear blossom notes.",
+  "gucciOneInfo": "GUCCI FLORA 100ml",
+  
+  "gucciTwo": "FLORA GORGEOUS",
+  "gucciTwoDesc": "A vibrant and captivating scent with gardenia, jasmine, and vanilla.",
+  "gucciTwoInfo": "GUCCI FLORA 100ml",
+  
+  "diorOne": "BLOOMING BOUQUET",
+  "diorOneDesc": "A fresh and romantic bouquet of peony, rose, and white musk.",
+  "diorOneInfo": "DIOR BLOOMING 100ml",
+  
+  "diorTwo": "J'ADORE",
+  "diorTwoDesc": "An iconic floral composition of ylang-ylang, rose, and jasmine.",
+  "diorTwoInfo": "DIOR J'ADORE 100ml",
+  
+  "chanelOne": "CHANEL NO. 5",
+  "chanelOneDesc": "A timeless classic with aldehydes, jasmine, rose, and sandalwood.",
+  "chanelOneInfo": "CHANEL NO.5 100ml",
+  
+  "chanelTwo": "COCO MADEMOISELLE",
+  "chanelTwoDesc": "A modern oriental fragrance with orange, jasmine, and patchouli.",
+  "chanelTwoInfo": "CHANEL COCO 100ml",
+  
+  "hermesOne": "TERRE D'HERMÈS",
+  "hermesOneDesc": "An earthy and woody scent with orange, grapefruit, and cedar.",
+  "hermesOneInfo": "HERMÈS TERRE 100ml",
+  
+  "hermesTwo": "TWILLY D'HERMÈS",
+  "hermesTwoDesc": "A spicy floral fragrance with ginger, tuberose, and sandalwood.",
+  "hermesTwoInfo": "HERMÈS TWILLY 100ml"
+
+}

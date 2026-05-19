@@ -1,0 +1,45 @@
+{
+  "@@locale": "ja",
+  "appTitle": "マイアプリ",
+  
+  "featured": "注目の",
+  "categories": "カテゴリー",
+  
+  "all": "すべて",
+  "missDior": "ミスディオール",
+  "chanel": "シャネル",
+  "gucci": "グッチ",
+  "hermes": "エルメス",
+  
+  "gucciOne": "フローラ ガーデニア",
+  "gucciOneDesc": "ガーデニア、ジャスミン、梨の花の香りが広がる、明るく輝くフローラルフレグランス。",
+  "gucciOneInfo": "グッチ フローラ 100ml",
+  
+  "gucciTwo": "フローラ ゴージャス",
+  "gucciTwoDesc": "クチナシ、ジャスミン、バニラを合わせた、生き生きとして魅惑的な香り。",
+  "gucciTwoInfo": "グッチ フローラ 100ml",
+  
+  "diorOne": "ブルーミングブーケ",
+  "diorOneDesc": "ピオニー、ローズ、ホワイトムスクのフレッシュでロマンチックなブーケ。",
+  "diorOneInfo": "ディオール ブルーミング 100ml",
+  
+  "diorTwo": "ジャドール",
+  "diorTwoDesc": "イランイラン、ローズ、ジャスミンの象徴的なフローラルコンポジション。",
+  "diorTwoInfo": "ディオール ジャドール 100ml",
+  
+  "chanelOne": "シャネル No.5",
+  "chanelOneDesc": "アルデハイド、ジャスミン、ローズ、サンダルウッドを配合した時代を超越したクラシック。",
+  "chanelOneInfo": "シャネル No.5 100ml",
+  
+  "chanelTwo": "ココ マドモアゼル",
+  "chanelTwoDesc": "オレンジ、ジャスミン、パチョリを配合したモダンなオリエンタルフレグランス。",
+  "chanelTwoInfo": "シャネル ココ 100ml",
+  
+  "hermesOne": "テール デルメス",
+  "hermesOneDesc": "オレンジ、グレープフルーツ、シダーを配合したアース感のあるウッディな香り。",
+  "hermesOneInfo": "エルメス テール 100ml",
+  
+  "hermesTwo": "トゥイリー デルメス",
+  "hermesTwoDesc": "ジンジャー、チュベローズ、サンダルウッドを配合したスパイシーなフローラルフレグランス。",
+  "hermesTwoInfo": "エルメス トゥイリー 100ml"
+}
