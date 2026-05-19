@@ -51,19 +51,25 @@ class _CategoriesPageState extends State<CategoriesPage> {
                           ),
 
                           CategoryChip(
-                            text: 'J\'Adore',
+                            text: 'Miss Dior',
                             isSelected: false,
                             onSelected: selectChip,
                           ),
 
                           CategoryChip(
-                            text: 'MISS DIOR',
+                            text: 'Chanel',
                             isSelected: false,
                             onSelected: selectChip,
                           ),
 
                           CategoryChip(
-                            text: 'POISON',
+                            text: 'Gucci',
+                            isSelected: false,
+                            onSelected: selectChip,
+                          ),
+
+                          CategoryChip(
+                            text: 'Hermes',
                             isSelected: false,
                             onSelected: selectChip,
                           ),
@@ -82,43 +88,57 @@ class _CategoriesPageState extends State<CategoriesPage> {
                   padding: EdgeInsets.only(top: 16, left: 8),
                   children: [
                     CategoryCard(
-                      name: 'Dior',
-                      picture: AssetImage('assets/images/perfume_1.jpg'),
+                      name: 'chanel',
+                      picture: AssetImage('assets/images/chanel/chanel_4.png'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'chanel',
+                      picture: AssetImage('assets/images/chanel/chanel_7.webp'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'gucci',
+                      picture: AssetImage('assets/images/gucci/gucci_1.png'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'gucci',
+                      picture: AssetImage('assets/images/gucci/gucci_2.webp'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'hermes',
+                      picture: AssetImage('assets/images/hermes/hermes_1.webp'),
+                      description: 'Amazing Smell',
+                      price: 'dollar 45',
+                      onPressed: () {},
+                    ),
+                    CategoryCard(
+                      name: 'hermes',
+                      picture: AssetImage('assets/images/hermes/hermes_3.png'),
                       description: 'Amazing Smell',
                       price: 'dollar 45',
                       onPressed: () {},
                     ),
                     CategoryCard(
                       name: 'Dior',
-                      picture: AssetImage('assets/images/perfume_1.jpg'),
+                      picture: AssetImage('assets/images/dior/dior_8.png'),
                       description: 'Amazing Smell',
                       price: 'dollar 45',
                       onPressed: () {},
                     ),
                     CategoryCard(
                       name: 'Dior',
-                      picture: AssetImage('assets/images/perfume_1.jpg'),
-                      description: 'Amazing Smell',
-                      price: 'dollar 45',
-                      onPressed: () {},
-                    ),
-                    CategoryCard(
-                      name: 'Dior',
-                      picture: AssetImage('assets/images/perfume_1.jpg'),
-                      description: 'Amazing Smell',
-                      price: 'dollar 45',
-                      onPressed: () {},
-                    ),
-                    CategoryCard(
-                      name: 'Dior',
-                      picture: AssetImage('assets/images/perfume_1.jpg'),
-                      description: 'Amazing Smell',
-                      price: 'dollar 45',
-                      onPressed: () {},
-                    ),
-                    CategoryCard(
-                      name: 'Dior',
-                      picture: AssetImage('assets/images/perfume_1.jpg'),
+                      picture: AssetImage('assets/images/dior/dior_4.webp'),
                       description: 'Amazing Smell',
                       price: 'dollar 45',
                       onPressed: () {},

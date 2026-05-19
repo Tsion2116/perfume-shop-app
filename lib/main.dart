@@ -20,7 +20,7 @@ class PerfumeShopApp extends StatelessWidget {
         ),
         useMaterial3: true,
       ),
-      home: ProductPage(),
+      home: CategoriesPage(),
     );
   }
 }

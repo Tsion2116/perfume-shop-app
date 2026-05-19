@@ -24,15 +24,16 @@ class CategoryCard extends StatelessWidget {
       onTap: onPressed,
       child: Container(
         decoration: BoxDecoration(
-          color: Colors.white,
+          color: Color(0xffF0EFF2),
           borderRadius: BorderRadius.circular(8),
         ),
         // margin: EdgeInsets.symmetric(horizontal: 8, vertical: 8),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
+          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
           children: [
             Text(name),
-            Expanded(child: Image(image: picture)),
+            SizedBox(width: 200, height: 200, child: Image(image: picture)),
             Text(description),
             Text(price),
           ],
